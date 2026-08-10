@@ -38,7 +38,7 @@ export const personalInfo = {
   },
   stats: {
     cgpa: "9.2",
-    projects: "3+",
+    projects: "4+",
     certifications: "5",
     dsaSolved: "150+",
     githubRepos: "12+",
@@ -151,6 +151,41 @@ export const skillsData = [
 ];
 
 export const projectsData = [
+  {
+    id: "agri-equipment-rental-system",
+    title: "Agri Equipment Rental System",
+    subtitle: "Agricultural Machinery & Tool Sharing Platform",
+    category: "Full Stack & Supply Chain",
+    image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "Engineered a web-based agricultural equipment rental application enabling farmers and tool owners to register, browse, schedule, and rent farming machinery efficiently.",
+    fullDescription: "The Agri Equipment Rental System is an online marketplace platform designed to empower farmers by providing accessible, cost-effective equipment sharing services. Features include owner inventory listing, automated rental duration calculator, booking management, equipment status tracking, and relational database persistence.",
+    technologies: ["Java", "Spring Boot / Servlets", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
+    architecture: ["Web User Portal", "MVC Architecture", "Spring Controller / Servlet Handler", "MySQL Database Layer", "Rental Duration Engine"],
+    features: [
+      "Farmer & Equipment Owner account registration and authentication",
+      "Dynamic catalog listing heavy machinery, tractors, and specialized tools",
+      "Automated booking date validation and rental fee calculator",
+      "MySQL relational database schema managing reservations and payment statuses",
+      "Responsive user interface tailored for desktop and mobile accessibility"
+    ],
+    github: "https://github.com/ezhilanand2002/agri-equipment-rental-system",
+    liveDemo: "https://agri-equipment-demo.vercel.app",
+    status: "Completed",
+    difficulty: "Advanced Web App",
+    codeSnippet: `@RestController
+@RequestMapping("/api/v1/rentals")
+public class RentalController {
+
+    @Autowired
+    private EquipmentRentalService rentalService;
+
+    @PostMapping("/book")
+    public ResponseEntity<RentalBookingResponse> createBooking(@RequestBody BookingRequest request) {
+        RentalBookingResponse response = rentalService.processBooking(request);
+        return ResponseEntity.ok(response);
+    }
+}`
+  },
   {
     id: "volun-track",
     title: "VolunTrack – Enterprise Volunteer & Fundraising Platform",

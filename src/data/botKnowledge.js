@@ -26,12 +26,15 @@ You can also use the contact form on the page to send a direct message!`;
     query.includes("build") ||
     query.includes("portfolio") ||
     query.includes("volun") ||
-    query.includes("weather")
+    query.includes("weather") ||
+    query.includes("agri") ||
+    query.includes("rental")
   ) {
-    return `Ezhil has developed 3 key software engineering projects:
-1. 🚀 **VolunTrack – Enterprise Volunteer & Fundraising Platform**: Multi-tier web app engineered with Java Spring Boot, Spring Security, JWT authentication, JPA/Hibernate, MySQL, and Maven.
-2. 🩸 **Blood Donation System**: Database-driven management application using Oracle MySQL with stock triggers & hospital request queues.
-3. ⛅ **Weather Forecasting Using Machine Learning**: Web application using Decision Tree & Support Vector Machine (SVM) models trained on meteorological data, served via Python Flask.`;
+    return `Ezhil has developed 4 key software engineering projects:
+1. 🌾 **Agri Equipment Rental System**: Agricultural machinery & tool sharing web platform built with Java, Spring Boot / Servlets, MySQL, HTML, CSS, and Bootstrap.
+2. 🚀 **VolunTrack – Enterprise Volunteer & Fundraising Platform**: Multi-tier web app engineered with Java Spring Boot, Spring Security, JWT authentication, JPA/Hibernate, MySQL, and Maven.
+3. 🩸 **Blood Donation System**: Database-driven management application using Oracle MySQL with stock triggers & hospital request queues.
+4. ⛅ **Weather Forecasting Using Machine Learning**: Web application using Decision Tree & Support Vector Machine (SVM) models trained on meteorological data, served via Python Flask.`;
   }
 
   // 3. Technical Skills
@@ -120,7 +123,7 @@ Focused on Java core, OOP design, RESTful microservices with Spring Boot, MySQL 
   return `I am Ezhil's AI Portfolio Assistant! You can ask me about:
 • "How to contact Ezhil?"
 • "Tell me about Ezhil's background and CGPA"
-• "What are Ezhil's projects like VolunTrack or Weather ML?"
+• "What are Ezhil's projects like Agri Rental or VolunTrack?"
 • "What technical skills does Ezhil know in Backend & AI?"
 • "Show Ezhil's industry certifications"`;
 };

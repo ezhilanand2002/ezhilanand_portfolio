@@ -1,99 +1,136 @@
-# Ezhil Anand V - Futuristic CSE Portfolio Website
+# 🚀 Ezhil Anand V — Computer Science & Engineering Portfolio
 
-A state-of-the-art, high-performance, futuristic portfolio website for **Ezhil Anand V** (Computer Science & Engineering Student, Full Stack Developer, and AI/ML Enthusiast). Inspired by design engineering standards from **Apple Developer, GitHub, Stripe, Vercel, Linear, Notion, and Microsoft Build**.
+<div align="center">
 
----
+  ![Portfolio Banner](https://img.shields.io/badge/EZHIL%20ANAND%20V-CSE%20PORTFOLIO-00F2FE?style=for-the-badge&logo=react&logoColor=black)
 
-## 🌟 Key Features & Highlights
+  [![CGPA](https://img.shields.io/badge/CGPA-9.2%2F10-brightgreen?style=for-the-badge&logo=google-academic)](https://github.com/ezhilanand2002)
+  [![React](https://img.shields.io/badge/React-18.3.1-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
+  [![Vite](https://img.shields.io/badge/Vite-5.4.21-purple?style=for-the-badge&logo=vite)](https://vitejs.dev/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.17-06B6D4?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
+  [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-- **Aesthetic Theme**: Dark Mode default with Cyberpunk neon accents (Cyan `#00F2FE`, Indigo `#6366F1`, Purple `#7F00FF`), glassmorphism cards, and interactive canvas backgrounds.
-- **Interactive AI Resume Assistant (`AIChatbot.jsx`)**: Built-in virtual assistant trained on Ezhil's resume to answer recruiter questions about CGPA (9.2/10), projects, skills, and certifications.
-- **Terminal Mode (`ezhil-cli`)**: Interactive command-line overlay (`~` or button trigger) supporting commands: `whoami`, `skills`, `projects`, `certs`, `edu`, `contact`, `clear`, `exit`.
-- **Command Palette (`Ctrl+K` / `⌘K`)**: Instant search overlay for quick navigation and file downloads.
-- **Competitive Coding Dashboard**: Real-time stats cards for LeetCode (`ezhilanand-LC`), HackerRank (`ezhilanandv`), and GitHub repos (`ezhilanandv`).
-- **Interactive Project Showcase**: Deep dives into *Smart NLP Chatbot* (Python Flask, Scikit-learn), *Blood Donation System* (Oracle MySQL), and *AICTE Counselling System* (Tkinter, Python) with expandable architecture modals, features list, and source code previews.
-- **Verified Certifications Gallery**: Highlights *UiPath Certified Automation Developer Associate*, *Oracle Cloud Infrastructure 2025 AI Foundations Associate*, *NASSCOM Digital Engineering Gold*, *NPTEL HCI*, and *Salesforce Agentblazer Champion*.
-- **Interactive Resume Viewer**: Embedded ATS-compliant document preview with text file export and one-click print functionality.
-- **Digital Rain / Matrix Mode**: Dynamic matrix rain canvas background toggle.
-- **Web Audio Sound Feedback**: Optional subtle sci-fi click sounds on interactions.
+  **A futuristic, cyberpunk-inspired, glassmorphic portfolio web application built for Computer Science & Engineering showcase.**
 
----
+  [✨ Live Demo](https://ezhilanand-portfolio.vercel.app) • [💼 LinkedIn](https://www.linkedin.com/in/ezhilanandv/) • [💻 LeetCode](https://leetcode.com/u/EzhilAnand/) • [🐙 GitHub](https://github.com/ezhilanand2002)
 
-## 📂 Project Structure
-
-```
-ezhil_anand_portfolio/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   ├── layout/
-│   │   │   ├── Navbar.jsx (Glass navigation & shortcut controls)
-│   │   │   ├── Footer.jsx (Social links & direct contacts)
-│   │   │   ├── TerminalModal.jsx (Interactive ezhil-cli CLI window)
-│   │   │   ├── CommandPalette.jsx (Ctrl+K search overlay)
-│   │   │   └── AIChatbot.jsx (Resume AI assistant)
-│   │   ├── sections/
-│   │   │   ├── Hero.jsx (Typewriter role, CTAs, holographic stats)
-│   │   │   ├── About.jsx (Academic timeline, CGPA 9.2, career objective)
-│   │   │   ├── Skills.jsx (Filterable tech matrix with level bars)
-│   │   │   ├── Projects.jsx (Featured CSE projects & modals)
-│   │   │   ├── Experience.jsx (EduSkills Java Full Stack Internship)
-│   │   │   ├── Certifications.jsx (UiPath, Oracle AI 2025, NASSCOM Gold)
-│   │   │   ├── CodingStats.jsx (LeetCode, HackerRank, GitHub metrics)
-│   │   │   ├── ResumeViewer.jsx (ATS resume preview & download)
-│   │   │   ├── Blog.jsx (Technical writing articles & reader modal)
-│   │   │   └── Contact.jsx (Direct copy channels & message form)
-│   │   └── ui/
-│   │       ├── CustomCursor.jsx (Glowing pointer trail)
-│   │       ├── MatrixBackground.jsx (Digital rain canvas)
-│   │       ├── ParticleBackground.jsx (Node network canvas)
-│   │       ├── ScrollProgress.jsx (Top progress bar)
-│   │       ├── LoadingScreen.jsx (Cyberpunk boot sequence loader)
-│   │       └── ProjectModal.jsx (Expandable project modal)
-│   ├── data/
-│   │   ├── portfolioData.js (Central resume & project data)
-│   │   └── botKnowledge.js (AI assistant knowledge base)
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-├── tailwind.config.js
-└── vite.config.js
-```
+</div>
 
 ---
 
-## 🚀 Running Locally
+## 👨‍💻 Candidate Profile
 
-1. Install dependencies:
+- **Name**: Ezhil Anand V
+- **Degree**: B.E. Computer Science and Engineering (2023 - 2027)
+- **Institution**: K S Rangasamy College of Technology, Tiruchengode
+- **Academic Score**: **CGPA 9.2 / 10**
+- **Location**: Tirupattur, Tamil Nadu, India
+- **Direct Email**: [ezhilanandv369@gmail.com](mailto:ezhilanandv369@gmail.com)
+- **Phone**: +91 7904372312
+
+---
+
+## 🛠️ Technical Skill Matrix
+
+| Category | Skills & Technologies |
+| :--- | :--- |
+| **Programming Languages** | Java, Python, C Language, JavaScript (ES6+), SQL |
+| **Backend Frameworks** | Spring Boot, Node.js, Express.js, JPA / Hibernate, Maven |
+| **Frontend Stack** | React.js, HTML5, CSS3, Tailwind CSS, Bootstrap |
+| **Databases & Tools** | MySQL, Oracle MySQL, GitHub, VS Code, Postman |
+| **AI & Machine Learning** | Scikit-Learn, Pandas, NumPy, Decision Trees, Support Vector Machine (SVM), Flask |
+| **Soft Skills** | Active Listener, Quick Learner, Adaptable, Flexible, Proactive Thinker |
+
+---
+
+## 🚀 Featured Software Engineering Projects
+
+### 1. 🌾 Agri Equipment Rental System
+- **Repository**: [`agri-equipment-rental-system`](https://github.com/ezhilanand2002/agri-equipment-rental-system)
+- **Tech Stack**: Java, Spring Boot / Servlets, MySQL, HTML5, CSS3, JavaScript, Bootstrap.
+- **Description**: Web-based agricultural machinery sharing platform allowing farmers and tool owners to register, browse, schedule reservations, and rent heavy farming equipment efficiently. Includes dynamic booking calculators and relational inventory schemas.
+
+### 2. 🚀 VolunTrack – Enterprise Volunteer & Fundraising Platform
+- **Repository**: [`voluntrack-springboot`](https://github.com/ezhilanand2002/voluntrack-springboot)
+- **Tech Stack**: Java (Spring Boot), Spring Security, JWT, JPA/Hibernate, MySQL, Bootstrap, Maven.
+- **Description**: Enterprise multi-tier web application to coordinate volunteer activities and charity donations. Features role-based access control (Admin, Volunteer, Donor), dynamic campaign stats dashboards, and secure relational database persistence.
+
+### 3. 🩸 Blood Donation System
+- **Repository**: [`Blood-donation`](https://github.com/ezhilanand2002/Blood-donation)
+- **Tech Stack**: Oracle MySQL, SQL Triggers, Relational Database Design, HTML/CSS Dashboard.
+- **Description**: Database-driven supply chain management system to connect voluntary donors, blood bank branches, and emergency hospital request queues with automated low-stock alert triggers.
+
+### 4. ⛅ Weather Forecasting Using Machine Learning
+- **Repository**: [`weather_prediction`](https://github.com/ezhilanand2002/weather_prediction)
+- **Tech Stack**: Python (Flask), Scikit-Learn, Pandas, NumPy, Decision Tree, Support Vector Machine (SVM).
+- **Description**: Predictive weather intelligence web application. Preprocesses meteorological datasets, compares Decision Tree and SVM classifier accuracy, and serves real-time inferences through an interactive Flask interface.
+
+---
+
+## 📜 Verified Industry Certifications
+
+| Certification Title | Issuing Organization | Status / Grade | Direct Download |
+| :--- | :--- | :--- | :--- |
+| **UiPath Certified Professional Automation Developer Associate** | UiPath | January 2026 | [`Download JPG`](/certificates/uipath_certificate.jpg) |
+| **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle University | November 2025 | [`Download PNG`](/certificates/oracle_ai_certificate.png) |
+| **NASSCOM Digital Engineering Certification** | NASSCOM FutureSkills Prime | Gold Category (70%+) | [`Download PNG`](/certificates/nasscom_gold_certificate.png) |
+| **NPTEL Human Computer Interaction** | NPTEL / IIT Madras | Elite Grade (83%) | [`Download PNG`](/certificates/nptel_hci_certificate.png) |
+| **Salesforce Agentblazer Champion** | Salesforce Trailhead | Champion Grade | Verified |
+
+---
+
+## 💻 Interactive Features
+
+- **⌘K Command Palette**: Press `⌘K` or `Ctrl+K` anywhere on the site to launch a Linear/Vercel-style fuzzy command navigator.
+- **Interactive CLI Terminal (`~`)**: Press `~` or click the terminal icon to access `ezhil-cli`, an interactive terminal supporting `whoami`, `skills`, `projects`, `certs`, `edu`, and `contact` commands.
+- **AI Resume Assistant (`AIChatbot.jsx`)**: Floating AI chatbot trained on candidate background, CGPA, projects, and contact info.
+- **Direct Mail Engine**: Form submission automatically dispatches recruiter messages straight into `ezhilanandv369@gmail.com`.
+
+---
+
+## ⚡ Quick Start & Local Setup
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) v18.0 or higher
+- `npm` or `yarn`
+
+### Installation Steps
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/ezhilanand2002/ezhilanand_portfolio.git
+   cd ezhilanand_portfolio
+   ```
+
+2. **Install dependencies**:
    ```bash
    npm install
    ```
 
-2. Start development server:
+3. **Start the local development server**:
    ```bash
    npm run dev
    ```
+   Open `http://localhost:3000` in your browser.
 
-3. Open browser at `http://localhost:3000`.
-
----
-
-## 💻 Technical Stack
-
-- **Frontend Core**: React 18, Vite 5, Tailwind CSS
-- **Design System**: Vanilla Glassmorphism, Custom HSL Color Tokens
-- **Icons**: Lucide Icons
-- **Canvas Visuals**: HTML5 Canvas Particle Engine & Matrix Rain
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
 
 ---
 
-## 📜 Resume Summary
+## 📫 Connect with Ezhil
 
-- **Candidate Name**: Ezhil Anand V
-- **Education**: B.E. Computer Science and Engineering (2023 - 2027), K S Rangasamy College of Technology | **CGPA: 9.2 / 10**
-- **Location**: Tirupattur, Tamil Nadu
-- **Email**: ezhilanandv369@gmail.com | **Phone**: +91 7904372312
-- **LeetCode**: `ezhilanand-LC` | **GitHub**: `ezhilanandv` | **HackerRank**: `ezhilanandv`
+- **Email**: [ezhilanandv369@gmail.com](mailto:ezhilanandv369@gmail.com)
+- **Phone**: +91 7904372312
+- **GitHub**: [github.com/ezhilanand2002](https://github.com/ezhilanand2002)
+- **LinkedIn**: [linkedin.com/in/ezhilanandv](https://www.linkedin.com/in/ezhilanandv/)
+- **LeetCode**: [leetcode.com/u/EzhilAnand](https://leetcode.com/u/EzhilAnand/)
+- **HackerRank**: [hackerrank.com/ezhilanandv](https://hackerrank.com/ezhilanandv)
+
+---
+
+<div align="center">
+  <sub>Engineered with ❤️ by <strong>Ezhil Anand V</strong>. All rights reserved.</sub>
+</div>
